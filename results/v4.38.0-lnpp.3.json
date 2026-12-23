@@ -1,0 +1,938 @@
+{
+  "label": "v4.38.0-lnpp.3",
+  "lean_version": "Lean (version 4.38.0-lnpp.3, arm64-apple-darwin27.3.0, commit 3a726320f43ebca1b93894487d33bc5839a5d03f, Release)",
+  "smoke": false,
+  "c_counts": {
+    "PackedLoopCompat:Tbl.insert": {
+      "matched_fns": 3,
+      "lean_is_exclusive": 3,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 14,
+      "lean_byte_array_uset(": 4,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 0,
+      "lean_alloc_ctor": 10,
+      "LEAN_STACK_CTOR": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 1,
+      "lean_inc_ref(": 4,
+      "lean_dec(": 7,
+      "lean_dec_ref(": 5
+    },
+    "PackedLoopUnique:Tbl.insert": {
+      "matched_fns": 3,
+      "lean_is_exclusive": 0,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 9,
+      "lean_byte_array_uset(": 0,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 0,
+      "lean_alloc_ctor": 3,
+      "LEAN_STACK_CTOR": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 0,
+      "lean_inc_ref(": 0,
+      "lean_dec(": 0,
+      "lean_dec_ref(": 1
+    },
+    "PackedProvedInPlace:expand": {
+      "matched_fns": 2,
+      "lean_is_exclusive": 13,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 70,
+      "lean_byte_array_uset(": 20,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 0,
+      "lean_alloc_ctor": 20,
+      "LEAN_STACK_CTOR": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 21,
+      "lean_inc_ref(": 24,
+      "lean_dec(": 78,
+      "lean_dec_ref(": 37
+    },
+    "PackedProvedInPlaceUnique:expand": {
+      "matched_fns": 2,
+      "lean_is_exclusive": 0,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 45,
+      "lean_byte_array_uset(": 0,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 5,
+      "lean_alloc_ctor": 0,
+      "LEAN_STACK_CTOR": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 0,
+      "lean_inc_ref(": 0,
+      "lean_dec(": 0,
+      "lean_dec_ref(": 0
+    },
+    "PackedProvedInPlaceUnique:all": {
+      "lean_is_exclusive": 2,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 63,
+      "lean_byte_array_uset(": 1,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 8,
+      "lean_alloc_ctor": 11,
+      "LEAN_STACK_CTOR": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 13,
+      "lean_inc_ref(": 2,
+      "lean_dec(": 28,
+      "lean_dec_ref(": 44
+    },
+    "PackedPair:expand": {
+      "matched_fns": 2,
+      "lean_is_exclusive": 1,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 0,
+      "lean_byte_array_uset(": 0,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 0,
+      "lean_alloc_ctor": 1,
+      "LEAN_STACK_CTOR": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 4,
+      "lean_inc_ref(": 0,
+      "lean_dec(": 0,
+      "lean_dec_ref(": 1
+    },
+    "PackedPair:all": {
+      "lean_is_exclusive": 5,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 14,
+      "lean_byte_array_uset(": 3,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 0,
+      "lean_alloc_ctor": 20,
+      "LEAN_STACK_CTOR": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 31,
+      "lean_inc_ref(": 3,
+      "lean_dec(": 46,
+      "lean_dec_ref(": 71
+    },
+    "PackedPairStep:stepPairNonEscaping": {
+      "matched_fns": 3,
+      "lean_is_exclusive": 0,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 0,
+      "lean_byte_array_uset(": 0,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 0,
+      "lean_alloc_ctor": 0,
+      "LEAN_STACK_CTOR": 2,
+      "lean_mark_mt": 0,
+      "lean_inc(": 0,
+      "lean_inc_ref(": 0,
+      "lean_dec(": 0,
+      "lean_dec_ref(": 2
+    },
+    "PackedPairStep:loopPairNonEscaping": {
+      "matched_fns": 9,
+      "lean_is_exclusive": 1,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 0,
+      "lean_byte_array_uset(": 0,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 0,
+      "lean_alloc_ctor": 1,
+      "LEAN_STACK_CTOR": 1,
+      "lean_mark_mt": 0,
+      "lean_inc(": 2,
+      "lean_inc_ref(": 0,
+      "lean_dec(": 5,
+      "lean_dec_ref(": 5
+    },
+    "TupleLoopBoxes:checkBFS_loops": {
+      "matched_fns": 25,
+      "lean_is_exclusive": 31,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 0,
+      "lean_byte_array_uset(": 0,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 0,
+      "lean_alloc_ctor": 45,
+      "LEAN_STACK_CTOR": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 67,
+      "lean_inc_ref(": 0,
+      "lean_dec(": 68,
+      "lean_dec_ref(": 56
+    },
+    "TupleLoopBoxes:all": {
+      "lean_is_exclusive": 33,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 0,
+      "lean_byte_array_uset(": 0,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 0,
+      "lean_alloc_ctor": 63,
+      "LEAN_STACK_CTOR": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 94,
+      "lean_inc_ref(": 4,
+      "lean_dec(": 146,
+      "lean_dec_ref(": 96
+    },
+    "SharedRead:stepOwned_stepBorrow": {
+      "matched_fns": 5,
+      "lean_is_exclusive": 0,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 0,
+      "lean_byte_array_uset(": 0,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 0,
+      "lean_alloc_ctor": 0,
+      "LEAN_STACK_CTOR": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 0,
+      "lean_inc_ref(": 0,
+      "lean_dec(": 4,
+      "lean_dec_ref(": 5
+    },
+    "ParallelTaskUnique:phase2Unique": {
+      "matched_fns": 6,
+      "lean_is_exclusive": 0,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 8,
+      "lean_byte_array_uset(": 0,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 0,
+      "lean_alloc_ctor": 1,
+      "LEAN_STACK_CTOR": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 1,
+      "lean_inc_ref(": 0,
+      "lean_dec(": 4,
+      "lean_dec_ref(": 2
+    }
+  },
+  "benchmarks": {
+    "packedProvedInPlace_n4_c18": {
+      "args": [
+        "4",
+        "18"
+      ],
+      "rounds": 3,
+      "median_ns": 57.73,
+      "min_ns": 57.335,
+      "max_ns": 60.764,
+      "all_ns": [
+        57.335,
+        60.764,
+        57.73
+      ],
+      "median_time_s": 0.0003,
+      "states": 4752,
+      "transitions": 13080,
+      "violations": 0
+    },
+    "packedProvedInPlaceUnique_n4_c18": {
+      "args": [
+        "4",
+        "18"
+      ],
+      "rounds": 3,
+      "median_ns": 48.567,
+      "min_ns": 48.55,
+      "max_ns": 49.304,
+      "all_ns": [
+        48.567,
+        48.55,
+        49.304
+      ],
+      "median_time_s": 0.0002,
+      "states": 4752,
+      "transitions": 13080,
+      "violations": 0
+    },
+    "packedProvedInPlace_n4_c22": {
+      "args": [
+        "4",
+        "22"
+      ],
+      "rounds": 3,
+      "median_ns": 82.851,
+      "min_ns": 73.048,
+      "max_ns": 91.207,
+      "all_ns": [
+        82.851,
+        91.207,
+        73.048
+      ],
+      "median_time_s": 0.0004,
+      "states": 4752,
+      "transitions": 13080,
+      "violations": 0
+    },
+    "packedProvedInPlaceUnique_n4_c22": {
+      "args": [
+        "4",
+        "22"
+      ],
+      "rounds": 3,
+      "median_ns": 67.699,
+      "min_ns": 64.069,
+      "max_ns": 70.067,
+      "all_ns": [
+        64.069,
+        67.699,
+        70.067
+      ],
+      "median_time_s": 0.0003,
+      "states": 4752,
+      "transitions": 13080,
+      "violations": 0
+    },
+    "packedProvedInPlace_n6_c22": {
+      "args": [
+        "6",
+        "22"
+      ],
+      "rounds": 3,
+      "median_ns": 116.024,
+      "min_ns": 114.366,
+      "max_ns": 116.416,
+      "all_ns": [
+        116.416,
+        116.024,
+        114.366
+      ],
+      "median_time_s": 0.2121,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "packedProvedInPlaceUnique_n6_c22": {
+      "args": [
+        "6",
+        "22"
+      ],
+      "rounds": 3,
+      "median_ns": 100.364,
+      "min_ns": 99.394,
+      "max_ns": 101.758,
+      "all_ns": [
+        100.364,
+        101.758,
+        99.394
+      ],
+      "median_time_s": 0.1835,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "packedProvedShared_n4_c18": {
+      "args": [
+        "4",
+        "18"
+      ],
+      "rounds": 1,
+      "median_ns": 25124.561,
+      "min_ns": 25124.561,
+      "max_ns": 25124.561,
+      "all_ns": [
+        25124.561
+      ],
+      "median_time_s": 0.1194,
+      "states": 4752,
+      "transitions": 13080,
+      "violations": 0
+    },
+    "packedProvedShared_n4_c22": {
+      "args": [
+        "4",
+        "22"
+      ],
+      "rounds": 1,
+      "median_ns": 232237.093,
+      "min_ns": 232237.093,
+      "max_ns": 232237.093,
+      "all_ns": [
+        232237.093
+      ],
+      "median_time_s": 1.1036,
+      "states": 4752,
+      "transitions": 13080,
+      "violations": 0
+    },
+    "packedU64_n6_c22": {
+      "args": [
+        "6",
+        "22"
+      ],
+      "rounds": 3,
+      "median_ns": 177.905,
+      "min_ns": 176.526,
+      "max_ns": 183.643,
+      "all_ns": [
+        177.905,
+        183.643,
+        176.526
+      ],
+      "median_time_s": 0.3252,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "packedPair_n6_c22": {
+      "args": [
+        "6",
+        "22"
+      ],
+      "rounds": 3,
+      "median_ns": 173.272,
+      "min_ns": 172.944,
+      "max_ns": 174.513,
+      "all_ns": [
+        174.513,
+        173.272,
+        172.944
+      ],
+      "median_time_s": 0.3167,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "packedPairStep_5m": {
+      "args": [
+        "5000000"
+      ],
+      "rounds": 3,
+      "median_ns": 3.749,
+      "min_ns": 3.653,
+      "max_ns": 3.781,
+      "all_ns": [
+        3.781,
+        3.749,
+        3.653
+      ],
+      "median_time_s": 0.0187,
+      "states": null,
+      "transitions": null,
+      "violations": null
+    },
+    "tupleLoopBoxes_n6": {
+      "args": [
+        "6"
+      ],
+      "rounds": 3,
+      "median_ns": 332.734,
+      "min_ns": 306.398,
+      "max_ns": 333.045,
+      "all_ns": [
+        306.398,
+        332.734,
+        333.045
+      ],
+      "median_time_s": 0.6082,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "sharedRead_owned_k1": {
+      "args": [
+        "1",
+        "owned",
+        "5000000"
+      ],
+      "rounds": 3,
+      "median_ns": 7.724,
+      "min_ns": 7.713,
+      "max_ns": 7.756,
+      "all_ns": [
+        7.713,
+        7.724,
+        7.756
+      ],
+      "median_time_s": null,
+      "states": null,
+      "transitions": null,
+      "violations": null
+    },
+    "sharedRead_persistent_k1": {
+      "args": [
+        "1",
+        "persistent",
+        "5000000"
+      ],
+      "rounds": 3,
+      "median_ns": 6.908,
+      "min_ns": 6.807,
+      "max_ns": 6.985,
+      "all_ns": [
+        6.807,
+        6.908,
+        6.985
+      ],
+      "median_time_s": null,
+      "states": null,
+      "transitions": null,
+      "violations": null
+    },
+    "sharedRead_borrowed_k1": {
+      "args": [
+        "1",
+        "borrowed",
+        "5000000"
+      ],
+      "rounds": 3,
+      "median_ns": 4.592,
+      "min_ns": 4.57,
+      "max_ns": 4.621,
+      "all_ns": [
+        4.621,
+        4.592,
+        4.57
+      ],
+      "median_time_s": null,
+      "states": null,
+      "transitions": null,
+      "violations": null
+    },
+    "sharedRead_owned_k2": {
+      "args": [
+        "2",
+        "owned",
+        "5000000"
+      ],
+      "rounds": 3,
+      "median_ns": 98.066,
+      "min_ns": 96.078,
+      "max_ns": 100.255,
+      "all_ns": [
+        98.066,
+        96.078,
+        100.255
+      ],
+      "median_time_s": null,
+      "states": null,
+      "transitions": null,
+      "violations": null
+    },
+    "sharedRead_persistent_k2": {
+      "args": [
+        "2",
+        "persistent",
+        "5000000"
+      ],
+      "rounds": 3,
+      "median_ns": 6.711,
+      "min_ns": 6.652,
+      "max_ns": 6.728,
+      "all_ns": [
+        6.711,
+        6.652,
+        6.728
+      ],
+      "median_time_s": null,
+      "states": null,
+      "transitions": null,
+      "violations": null
+    },
+    "sharedRead_borrowed_k2": {
+      "args": [
+        "2",
+        "borrowed",
+        "5000000"
+      ],
+      "rounds": 3,
+      "median_ns": 4.499,
+      "min_ns": 4.378,
+      "max_ns": 4.525,
+      "all_ns": [
+        4.499,
+        4.525,
+        4.378
+      ],
+      "median_time_s": null,
+      "states": null,
+      "transitions": null,
+      "violations": null
+    },
+    "sharedRead_owned_k4": {
+      "args": [
+        "4",
+        "owned",
+        "5000000"
+      ],
+      "rounds": 3,
+      "median_ns": 226.113,
+      "min_ns": 224.629,
+      "max_ns": 226.947,
+      "all_ns": [
+        224.629,
+        226.947,
+        226.113
+      ],
+      "median_time_s": null,
+      "states": null,
+      "transitions": null,
+      "violations": null
+    },
+    "sharedRead_persistent_k4": {
+      "args": [
+        "4",
+        "persistent",
+        "5000000"
+      ],
+      "rounds": 3,
+      "median_ns": 7.194,
+      "min_ns": 7.089,
+      "max_ns": 7.209,
+      "all_ns": [
+        7.194,
+        7.089,
+        7.209
+      ],
+      "median_time_s": null,
+      "states": null,
+      "transitions": null,
+      "violations": null
+    },
+    "sharedRead_borrowed_k4": {
+      "args": [
+        "4",
+        "borrowed",
+        "5000000"
+      ],
+      "rounds": 3,
+      "median_ns": 4.725,
+      "min_ns": 4.455,
+      "max_ns": 4.795,
+      "all_ns": [
+        4.795,
+        4.455,
+        4.725
+      ],
+      "median_time_s": null,
+      "states": null,
+      "transitions": null,
+      "violations": null
+    },
+    "parallelU64_seq_k1": {
+      "args": [
+        "6",
+        "22",
+        "1",
+        "seq"
+      ],
+      "rounds": 3,
+      "median_ns": 225.294,
+      "min_ns": 221.736,
+      "max_ns": 239.929,
+      "all_ns": [
+        239.929,
+        225.294,
+        221.736
+      ],
+      "median_time_s": 0.4118,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "parallelU64_task_k1": {
+      "args": [
+        "6",
+        "22",
+        "1",
+        "task"
+      ],
+      "rounds": 3,
+      "median_ns": 267.256,
+      "min_ns": 264.512,
+      "max_ns": 268.134,
+      "all_ns": [
+        267.256,
+        264.512,
+        268.134
+      ],
+      "median_time_s": 0.4885,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "parallelOwned_k1": {
+      "args": [
+        "6",
+        "22",
+        "1"
+      ],
+      "rounds": 3,
+      "median_ns": 212.374,
+      "min_ns": 211.215,
+      "max_ns": 213.374,
+      "all_ns": [
+        213.374,
+        211.215,
+        212.374
+      ],
+      "median_time_s": 0.3882,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "parallelTaskUnique_k1": {
+      "args": [
+        "6",
+        "22",
+        "1"
+      ],
+      "rounds": 3,
+      "median_ns": 175.426,
+      "min_ns": 173.625,
+      "max_ns": 178.183,
+      "all_ns": [
+        173.625,
+        175.426,
+        178.183
+      ],
+      "median_time_s": 0.3207,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "parallelU64_seq_k2": {
+      "args": [
+        "6",
+        "22",
+        "2",
+        "seq"
+      ],
+      "rounds": 3,
+      "median_ns": 231.671,
+      "min_ns": 210.58,
+      "max_ns": 231.885,
+      "all_ns": [
+        231.885,
+        231.671,
+        210.58
+      ],
+      "median_time_s": 0.4235,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "parallelU64_task_k2": {
+      "args": [
+        "6",
+        "22",
+        "2",
+        "task"
+      ],
+      "rounds": 3,
+      "median_ns": 142.488,
+      "min_ns": 141.917,
+      "max_ns": 145.456,
+      "all_ns": [
+        145.456,
+        142.488,
+        141.917
+      ],
+      "median_time_s": 0.2605,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "parallelOwned_k2": {
+      "args": [
+        "6",
+        "22",
+        "2"
+      ],
+      "rounds": 3,
+      "median_ns": 87.407,
+      "min_ns": 86.21,
+      "max_ns": 87.683,
+      "all_ns": [
+        87.407,
+        87.683,
+        86.21
+      ],
+      "median_time_s": 0.1598,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "parallelTaskUnique_k2": {
+      "args": [
+        "6",
+        "22",
+        "2"
+      ],
+      "rounds": 3,
+      "median_ns": 96.212,
+      "min_ns": 95.934,
+      "max_ns": 96.957,
+      "all_ns": [
+        96.212,
+        96.957,
+        95.934
+      ],
+      "median_time_s": 0.1759,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "parallelU64_seq_k4": {
+      "args": [
+        "6",
+        "22",
+        "4",
+        "seq"
+      ],
+      "rounds": 3,
+      "median_ns": 179.557,
+      "min_ns": 174.369,
+      "max_ns": 203.674,
+      "all_ns": [
+        203.674,
+        179.557,
+        174.369
+      ],
+      "median_time_s": 0.3282,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "parallelU64_task_k4": {
+      "args": [
+        "6",
+        "22",
+        "4",
+        "task"
+      ],
+      "rounds": 3,
+      "median_ns": 99.48,
+      "min_ns": 98.77,
+      "max_ns": 100.237,
+      "all_ns": [
+        100.237,
+        98.77,
+        99.48
+      ],
+      "median_time_s": 0.1818,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "parallelOwned_k4": {
+      "args": [
+        "6",
+        "22",
+        "4"
+      ],
+      "rounds": 3,
+      "median_ns": 44.615,
+      "min_ns": 44.026,
+      "max_ns": 46.178,
+      "all_ns": [
+        44.026,
+        44.615,
+        46.178
+      ],
+      "median_time_s": 0.0816,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "parallelTaskUnique_k4": {
+      "args": [
+        "6",
+        "22",
+        "4"
+      ],
+      "rounds": 3,
+      "median_ns": 76.614,
+      "min_ns": 76.323,
+      "max_ns": 77.646,
+      "all_ns": [
+        77.646,
+        76.323,
+        76.614
+      ],
+      "median_time_s": 0.14,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "taskTransfer_unique_32mb_20": {
+      "args": [
+        "unique",
+        "32",
+        "20"
+      ],
+      "rounds": 3,
+      "median_ns": 23950.0,
+      "min_ns": 21460.45,
+      "max_ns": 24383.35,
+      "all_ns": [
+        23950.0,
+        21460.45,
+        24383.35
+      ],
+      "median_time_s": 0.0005,
+      "states": null,
+      "transitions": null,
+      "violations": null
+    },
+    "taskTransfer_stock_32mb_20": {
+      "args": [
+        "stock",
+        "32",
+        "20"
+      ],
+      "rounds": 3,
+      "median_ns": 531918.75,
+      "min_ns": 531418.75,
+      "max_ns": 539987.5,
+      "all_ns": [
+        539987.5,
+        531918.75,
+        531418.75
+      ],
+      "median_time_s": 0.0106,
+      "states": null,
+      "transitions": null,
+      "violations": null
+    }
+  },
+  "mark_linear": {
+    "inplace_exit": 0,
+    "inplace_stdout": "inplace ok b1[0]=42",
+    "shared_exit": 1,
+    "shared_stderr": "backtrace:\n0   markLinearCheck                     0x0000000104418708 _ZN4leanL15print_backtraceEb + 60\n1   markLinearCheck                     0x000000010441808c lean_copy_sarray_nonlinear + 80\n2   markLinearCheck                     0x0000000104324ac4 _lean_main + 644\n3   markLinearCheck                     0x000000010441245c _ZNSt3__110__function6__funcIZ13lean_run_mainE3$_0FvvEEclEv + 40\n4   markLinearCheck                     0x00000001044110ec _ZN4lean7lthread3imp5_mainEPv + 60\n5   libsystem_pthread.dylib             0x000000019ae81ce4 _pthread_start + 136\n6   libsystem_pthread.dylib             0x000000019ae7ccd0 thread_start + 8\nINTERNAL PANIC: scalar array marked by `markLinear` was used non-linearly",
+    "passed": true
+  },
+  "sneak_box_check": {
+    "exit": 0,
+    "stdout": "pa=(5,15) py=(99,99)",
+    "stderr": "",
+    "passed": true
+  },
+  "negative_controls": {
+    "PackedProvedSharedUniqueNeg": {
+      "exit": 1,
+      "rejected": true,
+      "output": "neg/PackedProvedSharedUniqueNeg.lean:27:33: error: `LnppPLoopUnique.Tbl.insert` needs `t` unique (`@*`), but in `visitSharedBug` the value passed may have another reference"
+    },
+    "TaskTransferNeg": {
+      "exit": 1,
+      "rejected": true,
+      "output": "neg/TaskTransferNeg.lean:14:11: error: `Task.spawnUnique` needs `arg` unique (`@*`), but in `useAfterSpawnUnique` the value passed may have another reference"
+    },
+    "SharedReadEscapeNeg": {
+      "warn_mode_exit": 0,
+      "warn_count": 3,
+      "warn_output": "neg/SharedReadEscapeNeg.lean:28:12: warning: borrow escape: in `loopBorrowEscapesToOwned`, explicit `@&` parameter `t` escapes \u2014 passed to owned parameter of `stepOwned` (inserts hidden `inc`/`dec`)\nneg/SharedReadEscapeNeg.lean:32:16: warning: borrow escape: in `borrowEscapesToPair`, explicit `@&` parameter `t` escapes \u2014 stored in constructor `Prod.mk` (inserts hidden `inc`/`dec`)\nneg/SharedReadEscapeNeg.lean:36:16: warning: borrow escape: in `borrowEscapesToTask`, explicit `@&` parameter `t` escapes \u2014 captured in closure passed to `Task.spawn` (triggers `lean_mark_mt` promotion and hidden `inc`/`dec`)",
+      "error_mode_exit": 1,
+      "error_count": 3,
+      "error_output": "neg/SharedReadEscapeNeg.lean:28:12: error: borrow escape: in `loopBorrowEscapesToOwned`, explicit `@&` parameter `t` escapes \u2014 passed to owned parameter of `stepOwned` (inserts hidden `inc`/`dec`)\nneg/SharedReadEscapeNeg.lean:32:16: error: borrow escape: in `borrowEscapesToPair`, explicit `@&` parameter `t` escapes \u2014 stored in constructor `Prod.mk` (inserts hidden `inc`/`dec`)\nneg/SharedReadEscapeNeg.lean:36:16: error: borrow escape: in `borrowEscapesToTask`, explicit `@&` parameter `t` escapes \u2014 captured in closure passed to `Task.spawn` (triggers `lean_mark_mt` promotion and hidden `inc`/`dec`)",
+      "clean_SharedRead_exit": 0,
+      "clean_SharedRead_output": "",
+      "passed": true
+    }
+  }
+}

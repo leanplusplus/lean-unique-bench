@@ -1,0 +1,16 @@
+lean-unique-bench
+Copyright (c) 2026 Alex Newman (leanplusplus)
+
+This repository is a derivative work adapted from:
+  odysseus0/lean-model-checker-perf
+  https://github.com/odysseus0/lean-model-checker-perf
+  Copyright (c) 2026 Tengji Zhang (TJ Zhang)
+  Licensed under the Apache License, Version 2.0.
+
+Original Peterson model-checker benchmarks, hash-table layouts, shared-read
+benchmarks, and parallel shard benchmarks are adapted from
+odysseus0/lean-model-checker-perf under the Apache License, Version 2.0.
+Extensions for Lean++ (@* uniqueness annotations, .stackLocal SROA targets,
+UniqueTask / Task.spawnUnique benchmarks, @& borrow-escape negative controls,
+ByteArray.markLinear runtime checks, and ExpandResetReuse soundness checks)
+are likewise licensed under the Apache License, Version 2.0.
