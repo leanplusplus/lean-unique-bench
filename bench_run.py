@@ -70,6 +70,9 @@ def count_c_patterns(c_path: Path, fn_regex: str | None = None):
         "lean_array_push_unique",
         "lean_alloc_ctor",
         "LEAN_STACK_CTOR",
+        "l_ByteArray_extract",
+        "lean_byte_array_copy_slice",
+        "lean_mk_empty_byte_array",
         "lean_mark_mt",
         "lean_inc(",
         "lean_inc_ref(",
@@ -181,6 +184,15 @@ def verify_negative_controls():
         "passed": p3w.returncode == 0 and warn_count >= 3 and p3e.returncode != 0 and err_count >= 3 and p3ok.returncode == 0,
     }
 
+    # 4. @* DmaBuf rejects double-consume / use-after-intoPa at compile time
+    p4 = run_cmd(["lake", "env", "lean", "neg/DmaBufDoubleUseNeg.lean"], check=False)
+    out4 = (p4.stdout + "\n" + p4.stderr).strip()
+    results["DmaBufDoubleUseNeg"] = {
+        "exit": p4.returncode,
+        "rejected": p4.returncode != 0 and ("unique (`@*`)" in out4 or "unique (@*)" in out4),
+        "output": out4,
+    }
+
     return results
 
 
@@ -208,13 +220,24 @@ def main():
         "c_counts": {
             "PackedLoopCompat:Tbl.insert": count_c_patterns(ir_dir / "PackedLoopCompat.c", r"Tbl_insert"),
             "PackedLoopUnique:Tbl.insert": count_c_patterns(ir_dir / "PackedLoopUnique.c", r"Tbl_insert"),
+            "PackedLoopUnboxed:probeUnboxed_unbox": count_c_patterns(ir_dir / "PackedLoopUnboxed.c", r"probeUnboxed___redArg___unbox\("),
+            "PackedLoopUnboxed:Tbl.insert": count_c_patterns(ir_dir / "PackedLoopUnboxed.c", r"Tbl_insert\("),
             "PackedProvedInPlace:expand": count_c_patterns(ir_dir / "PackedProvedInPlace.c", r"_expand\b"),
             "PackedProvedInPlaceUnique:expand": count_c_patterns(ir_dir / "PackedProvedInPlaceUnique.c", r"_expand\b"),
             "PackedProvedInPlaceUnique:all": count_c_patterns(ir_dir / "PackedProvedInPlaceUnique.c"),
+            "PackedProvedUnboxed:expand": count_c_patterns(ir_dir / "PackedProvedUnboxed.c", r"_expand\("),
+            "PackedProvedUnboxed:conflict_critCount": count_c_patterns(ir_dir / "PackedProvedUnboxed.c", r"_(conflict|critCount)\("),
             "PackedPair:expand": count_c_patterns(ir_dir / "PackedPair.c", r"_expand\b"),
             "PackedPair:all": count_c_patterns(ir_dir / "PackedPair.c"),
             "PackedPairStep:stepPairNonEscaping": count_c_patterns(ir_dir / "PackedPairStep.c", r"stepPairNonEscaping"),
+            "PackedPairStep:loopPairNonEscaping_unbox": count_c_patterns(ir_dir / "PackedPairStep.c", r"forIn_x27_loop___at___00loopPairNonEscaping_spec__0___scalar___redArg___unbox\("),
             "PackedPairStep:loopPairNonEscaping": count_c_patterns(ir_dir / "PackedPairStep.c", r"loopPairNonEscaping"),
+            "PackedPairUnboxed:stepPairReturn_unbox": count_c_patterns(ir_dir / "PackedPairUnboxed.c", r"stepPairReturn___unbox\("),
+            "PackedPairUnboxed:loopPairScalar": count_c_patterns(ir_dir / "PackedPairUnboxed.c", r"(loopPairScalar\(|while_loop___at___00loopPairScalar_spec__0___scalar___redArg___unbox\()"),
+            "ByteSpanBench:parseFramesExtract": count_c_patterns(ir_dir / "ByteSpanBench.c", r"(parseFramesExtract\(|repeatM_erased___at___00ByteSpanBench_parseFramesExtract_spec__0___scalar___redArg)"),
+            "ByteSpanBench:parseFramesByteSpan": count_c_patterns(ir_dir / "ByteSpanBench.c", r"(parseFramesByteSpan\(|repeatM_erased___at___00ByteSpanBench_parseFramesByteSpan_spec__\d+___scalar___redArg___unbox\()"),
+            "DmaPacketBench:rewritePacketCopy": count_c_patterns(ir_dir / "DmaPacketBench.c", r"(rewritePacketCopy\(|forIn_x27_loop___at___00DmaPacketBench_rewritePacketCopy)"),
+            "DmaPacketBench:rewritePacketDma_unbox": count_c_patterns(ir_dir / "DmaPacketBench.c", r"(rewritePacketDma___unbox\(|runDmaLoop\(|repeatM_erased___at___00DmaPacketBench_runDmaLoop_spec__0___scalar___redArg___unbox\()"),
             "TupleLoopBoxes:checkBFS_loops": count_c_patterns(ir_dir / "TupleLoopBoxes.c", r"checkBFS_spec__"),
             "TupleLoopBoxes:all": count_c_patterns(ir_dir / "TupleLoopBoxes.c"),
             "SharedRead:stepOwned_stepBorrow": count_c_patterns(ir_dir / "SharedRead.c", r"step(Owned|Borrow)"),
@@ -233,11 +256,18 @@ def main():
         print(f"[{args.label}] Running smoke benchmarks...", flush=True)
         b["packedProvedInPlace_n4_c18"] = bench_exe(bin_dir, "packedProvedInPlace", ["4", "18"], r)
         b["packedProvedInPlaceUnique_n4_c18"] = bench_exe(bin_dir, "packedProvedInPlaceUnique", ["4", "18"], r)
+        b["packedProvedUnboxed_n4_c18"] = bench_exe(bin_dir, "packedProvedUnboxed", ["4", "18"], r)
         if not args.skip_slow_shared:
             b["packedProvedShared_n4_c18"] = bench_exe(bin_dir, "packedProvedShared", ["4", "18"], 1)
         b["packedU64_n4_c18"] = bench_exe(bin_dir, "packedU64", ["4", "18"], r)
         b["packedPair_n4_c18"] = bench_exe(bin_dir, "packedPair", ["4", "18"], r)
         b["packedPairStep_500k"] = bench_exe(bin_dir, "packedPairStep", ["500000"], r)
+        b["packedPairUnboxed_for_nat_500k"] = bench_exe(bin_dir, "packedPairUnboxed", ["for_nat", "500000"], r)
+        b["packedPairUnboxed_scalar_500k"] = bench_exe(bin_dir, "packedPairUnboxed", ["scalar", "500000"], r)
+        b["byteSpanBench_extract_30"] = bench_exe(bin_dir, "byteSpanBench", ["extract", "30"], r)
+        b["byteSpanBench_span_30"] = bench_exe(bin_dir, "byteSpanBench", ["span", "30"], r)
+        b["dmaPacketBench_copy_500k"] = bench_exe(bin_dir, "dmaPacketBench", ["copy", "500000"], r)
+        b["dmaPacketBench_dmabuf_500k"] = bench_exe(bin_dir, "dmaPacketBench", ["dmabuf", "500000"], r)
         b["tupleLoopBoxes_n4"] = bench_exe(bin_dir, "tupleLoopBoxes", ["4"], r)
         for mode in ("owned", "persistent", "borrowed"):
             b[f"sharedRead_{mode}_k4_500k"] = bench_exe(bin_dir, "sharedRead", ["4", mode, "500000"], r)
@@ -251,21 +281,32 @@ def main():
         print(f"[{args.label}] Running PackedProvedInPlace & Unique (N=4 capBits=18/22, N=6 capBits=22)...", flush=True)
         b["packedProvedInPlace_n4_c18"] = bench_exe(bin_dir, "packedProvedInPlace", ["4", "18"], r)
         b["packedProvedInPlaceUnique_n4_c18"] = bench_exe(bin_dir, "packedProvedInPlaceUnique", ["4", "18"], r)
+        b["packedProvedUnboxed_n4_c18"] = bench_exe(bin_dir, "packedProvedUnboxed", ["4", "18"], r)
         b["packedProvedInPlace_n4_c22"] = bench_exe(bin_dir, "packedProvedInPlace", ["4", "22"], r)
         b["packedProvedInPlaceUnique_n4_c22"] = bench_exe(bin_dir, "packedProvedInPlaceUnique", ["4", "22"], r)
+        b["packedProvedUnboxed_n4_c22"] = bench_exe(bin_dir, "packedProvedUnboxed", ["4", "22"], r)
         b["packedProvedInPlace_n6_c22"] = bench_exe(bin_dir, "packedProvedInPlace", ["6", "22"], r)
         b["packedProvedInPlaceUnique_n6_c22"] = bench_exe(bin_dir, "packedProvedInPlaceUnique", ["6", "22"], r)
+        b["packedProvedUnboxed_n6_c22"] = bench_exe(bin_dir, "packedProvedUnboxed", ["6", "22"], r)
 
         if not args.skip_slow_shared:
             print(f"[{args.label}] Running PackedProvedShared (N=4 capBits=18 & capBits=22, 1 round)...", flush=True)
             b["packedProvedShared_n4_c18"] = bench_exe(bin_dir, "packedProvedShared", ["4", "18"], 1)
             b["packedProvedShared_n4_c22"] = bench_exe(bin_dir, "packedProvedShared", ["4", "22"], 1)
 
-        print(f"[{args.label}] Running PackedU64, PackedPair, PackedPairStep, TupleLoopBoxes...", flush=True)
+        print(f"[{args.label}] Running PackedU64, PackedPair, PackedPairStep, PackedPairUnboxed, TupleLoopBoxes...", flush=True)
         b["packedU64_n6_c22"] = bench_exe(bin_dir, "packedU64", ["6", "22"], r)
         b["packedPair_n6_c22"] = bench_exe(bin_dir, "packedPair", ["6", "22"], r)
         b["packedPairStep_5m"] = bench_exe(bin_dir, "packedPairStep", ["5000000"], r)
+        b["packedPairUnboxed_for_nat_5m"] = bench_exe(bin_dir, "packedPairUnboxed", ["for_nat", "5000000"], r)
+        b["packedPairUnboxed_scalar_5m"] = bench_exe(bin_dir, "packedPairUnboxed", ["scalar", "5000000"], r)
         b["tupleLoopBoxes_n6"] = bench_exe(bin_dir, "tupleLoopBoxes", ["6"], r)
+
+        print(f"[{args.label}] Running ByteSpanBench (16,384 x 300 = 4,915,200 64B frames) & DmaPacketBench (5M 64B packets)...", flush=True)
+        b["byteSpanBench_extract_300"] = bench_exe(bin_dir, "byteSpanBench", ["extract", "300"], r)
+        b["byteSpanBench_span_300"] = bench_exe(bin_dir, "byteSpanBench", ["span", "300"], r)
+        b["dmaPacketBench_copy_5m"] = bench_exe(bin_dir, "dmaPacketBench", ["copy", "5000000"], r)
+        b["dmaPacketBench_dmabuf_5m"] = bench_exe(bin_dir, "dmaPacketBench", ["dmabuf", "5000000"], r)
 
         print(f"[{args.label}] Running SharedRead (k=1,2,4 owned/persistent/borrowed, 5M iters)...", flush=True)
         for k in ("1", "2", "4"):
@@ -326,6 +367,8 @@ def main():
             failures.append("neg/TaskTransferNeg.lean")
         if not nc["SharedReadEscapeNeg"]["passed"]:
             failures.append("neg/SharedReadEscapeNeg.lean")
+        if not nc["DmaBufDoubleUseNeg"]["rejected"]:
+            failures.append("neg/DmaBufDoubleUseNeg.lean")
     if failures:
         print(f"[{args.label}] VERIFICATION FAILED: {', '.join(failures)}", file=sys.stderr)
         sys.exit(1)

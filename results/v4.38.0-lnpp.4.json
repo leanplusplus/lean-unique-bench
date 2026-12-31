@@ -1,0 +1,1362 @@
+{
+  "label": "v4.38.0-lnpp.4",
+  "lean_version": "Lean (version 4.38.0-lnpp.4, arm64-apple-darwin27.3.0, commit 9b2651ff6b5e6502bbad4bca69b1a54e37799b71, Release)",
+  "smoke": false,
+  "c_counts": {
+    "PackedLoopCompat:Tbl.insert": {
+      "matched_fns": 3,
+      "lean_is_exclusive": 3,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 14,
+      "lean_byte_array_uset(": 4,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 0,
+      "lean_alloc_ctor": 10,
+      "LEAN_STACK_CTOR": 0,
+      "l_ByteArray_extract": 0,
+      "lean_byte_array_copy_slice": 0,
+      "lean_mk_empty_byte_array": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 1,
+      "lean_inc_ref(": 4,
+      "lean_dec(": 7,
+      "lean_dec_ref(": 5
+    },
+    "PackedLoopUnique:Tbl.insert": {
+      "matched_fns": 3,
+      "lean_is_exclusive": 0,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 9,
+      "lean_byte_array_uset(": 0,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 0,
+      "lean_alloc_ctor": 3,
+      "LEAN_STACK_CTOR": 0,
+      "l_ByteArray_extract": 0,
+      "lean_byte_array_copy_slice": 0,
+      "lean_mk_empty_byte_array": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 0,
+      "lean_inc_ref(": 0,
+      "lean_dec(": 0,
+      "lean_dec_ref(": 1
+    },
+    "PackedLoopUnboxed:probeUnboxed_unbox": {
+      "matched_fns": 2,
+      "lean_is_exclusive": 0,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 0,
+      "lean_byte_array_uset(": 0,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 0,
+      "lean_alloc_ctor": 0,
+      "LEAN_STACK_CTOR": 0,
+      "l_ByteArray_extract": 0,
+      "lean_byte_array_copy_slice": 0,
+      "lean_mk_empty_byte_array": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 0,
+      "lean_inc_ref(": 0,
+      "lean_dec(": 0,
+      "lean_dec_ref(": 0
+    },
+    "PackedLoopUnboxed:Tbl.insert": {
+      "matched_fns": 2,
+      "lean_is_exclusive": 0,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 9,
+      "lean_byte_array_uset(": 0,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 0,
+      "lean_alloc_ctor": 4,
+      "LEAN_STACK_CTOR": 0,
+      "l_ByteArray_extract": 0,
+      "lean_byte_array_copy_slice": 0,
+      "lean_mk_empty_byte_array": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 0,
+      "lean_inc_ref(": 0,
+      "lean_dec(": 0,
+      "lean_dec_ref(": 0
+    },
+    "PackedProvedInPlace:expand": {
+      "matched_fns": 2,
+      "lean_is_exclusive": 13,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 70,
+      "lean_byte_array_uset(": 20,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 0,
+      "lean_alloc_ctor": 20,
+      "LEAN_STACK_CTOR": 0,
+      "l_ByteArray_extract": 0,
+      "lean_byte_array_copy_slice": 0,
+      "lean_mk_empty_byte_array": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 21,
+      "lean_inc_ref(": 24,
+      "lean_dec(": 78,
+      "lean_dec_ref(": 37
+    },
+    "PackedProvedInPlaceUnique:expand": {
+      "matched_fns": 2,
+      "lean_is_exclusive": 0,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 45,
+      "lean_byte_array_uset(": 0,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 5,
+      "lean_alloc_ctor": 0,
+      "LEAN_STACK_CTOR": 0,
+      "l_ByteArray_extract": 0,
+      "lean_byte_array_copy_slice": 0,
+      "lean_mk_empty_byte_array": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 0,
+      "lean_inc_ref(": 0,
+      "lean_dec(": 0,
+      "lean_dec_ref(": 0
+    },
+    "PackedProvedInPlaceUnique:all": {
+      "lean_is_exclusive": 2,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 63,
+      "lean_byte_array_uset(": 1,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 8,
+      "lean_alloc_ctor": 11,
+      "LEAN_STACK_CTOR": 0,
+      "l_ByteArray_extract": 0,
+      "lean_byte_array_copy_slice": 0,
+      "lean_mk_empty_byte_array": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 13,
+      "lean_inc_ref(": 2,
+      "lean_dec(": 28,
+      "lean_dec_ref(": 44
+    },
+    "PackedProvedUnboxed:expand": {
+      "matched_fns": 2,
+      "lean_is_exclusive": 0,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 45,
+      "lean_byte_array_uset(": 0,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 5,
+      "lean_alloc_ctor": 0,
+      "LEAN_STACK_CTOR": 0,
+      "l_ByteArray_extract": 0,
+      "lean_byte_array_copy_slice": 0,
+      "lean_mk_empty_byte_array": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 0,
+      "lean_inc_ref(": 0,
+      "lean_dec(": 0,
+      "lean_dec_ref(": 0
+    },
+    "PackedProvedUnboxed:conflict_critCount": {
+      "matched_fns": 4,
+      "lean_is_exclusive": 0,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 0,
+      "lean_byte_array_uset(": 0,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 0,
+      "lean_alloc_ctor": 0,
+      "LEAN_STACK_CTOR": 0,
+      "l_ByteArray_extract": 0,
+      "lean_byte_array_copy_slice": 0,
+      "lean_mk_empty_byte_array": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 0,
+      "lean_inc_ref(": 0,
+      "lean_dec(": 0,
+      "lean_dec_ref(": 0
+    },
+    "PackedPair:expand": {
+      "matched_fns": 2,
+      "lean_is_exclusive": 1,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 0,
+      "lean_byte_array_uset(": 0,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 0,
+      "lean_alloc_ctor": 1,
+      "LEAN_STACK_CTOR": 0,
+      "l_ByteArray_extract": 0,
+      "lean_byte_array_copy_slice": 0,
+      "lean_mk_empty_byte_array": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 4,
+      "lean_inc_ref(": 0,
+      "lean_dec(": 0,
+      "lean_dec_ref(": 1
+    },
+    "PackedPair:all": {
+      "lean_is_exclusive": 5,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 14,
+      "lean_byte_array_uset(": 3,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 0,
+      "lean_alloc_ctor": 19,
+      "LEAN_STACK_CTOR": 0,
+      "l_ByteArray_extract": 0,
+      "lean_byte_array_copy_slice": 0,
+      "lean_mk_empty_byte_array": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 31,
+      "lean_inc_ref(": 3,
+      "lean_dec(": 53,
+      "lean_dec_ref(": 66
+    },
+    "PackedPairStep:stepPairNonEscaping": {
+      "matched_fns": 3,
+      "lean_is_exclusive": 0,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 0,
+      "lean_byte_array_uset(": 0,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 0,
+      "lean_alloc_ctor": 0,
+      "LEAN_STACK_CTOR": 2,
+      "l_ByteArray_extract": 0,
+      "lean_byte_array_copy_slice": 0,
+      "lean_mk_empty_byte_array": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 0,
+      "lean_inc_ref(": 0,
+      "lean_dec(": 0,
+      "lean_dec_ref(": 2
+    },
+    "PackedPairStep:loopPairNonEscaping_unbox": {
+      "matched_fns": 2,
+      "lean_is_exclusive": 0,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 0,
+      "lean_byte_array_uset(": 0,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 0,
+      "lean_alloc_ctor": 0,
+      "LEAN_STACK_CTOR": 1,
+      "l_ByteArray_extract": 0,
+      "lean_byte_array_copy_slice": 0,
+      "lean_mk_empty_byte_array": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 0,
+      "lean_inc_ref(": 0,
+      "lean_dec(": 2,
+      "lean_dec_ref(": 0
+    },
+    "PackedPairStep:loopPairNonEscaping": {
+      "matched_fns": 17,
+      "lean_is_exclusive": 0,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 0,
+      "lean_byte_array_uset(": 0,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 0,
+      "lean_alloc_ctor": 3,
+      "LEAN_STACK_CTOR": 2,
+      "l_ByteArray_extract": 0,
+      "lean_byte_array_copy_slice": 0,
+      "lean_mk_empty_byte_array": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 0,
+      "lean_inc_ref(": 0,
+      "lean_dec(": 5,
+      "lean_dec_ref(": 10
+    },
+    "PackedPairUnboxed:stepPairReturn_unbox": {
+      "matched_fns": 2,
+      "lean_is_exclusive": 0,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 0,
+      "lean_byte_array_uset(": 0,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 0,
+      "lean_alloc_ctor": 0,
+      "LEAN_STACK_CTOR": 0,
+      "l_ByteArray_extract": 0,
+      "lean_byte_array_copy_slice": 0,
+      "lean_mk_empty_byte_array": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 0,
+      "lean_inc_ref(": 0,
+      "lean_dec(": 0,
+      "lean_dec_ref(": 0
+    },
+    "PackedPairUnboxed:loopPairScalar": {
+      "matched_fns": 2,
+      "lean_is_exclusive": 0,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 0,
+      "lean_byte_array_uset(": 0,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 0,
+      "lean_alloc_ctor": 0,
+      "LEAN_STACK_CTOR": 0,
+      "l_ByteArray_extract": 0,
+      "lean_byte_array_copy_slice": 0,
+      "lean_mk_empty_byte_array": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 0,
+      "lean_inc_ref(": 0,
+      "lean_dec(": 0,
+      "lean_dec_ref(": 0
+    },
+    "ByteSpanBench:parseFramesExtract": {
+      "matched_fns": 8,
+      "lean_is_exclusive": 0,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 0,
+      "lean_byte_array_uset(": 0,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 0,
+      "lean_alloc_ctor": 1,
+      "LEAN_STACK_CTOR": 0,
+      "l_ByteArray_extract": 0,
+      "lean_byte_array_copy_slice": 0,
+      "lean_mk_empty_byte_array": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 0,
+      "lean_inc_ref(": 0,
+      "lean_dec(": 2,
+      "lean_dec_ref(": 4
+    },
+    "ByteSpanBench:parseFramesByteSpan": {
+      "matched_fns": 6,
+      "lean_is_exclusive": 0,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 0,
+      "lean_byte_array_uset(": 0,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 0,
+      "lean_alloc_ctor": 0,
+      "LEAN_STACK_CTOR": 3,
+      "l_ByteArray_extract": 0,
+      "lean_byte_array_copy_slice": 0,
+      "lean_mk_empty_byte_array": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 0,
+      "lean_inc_ref(": 0,
+      "lean_dec(": 0,
+      "lean_dec_ref(": 7
+    },
+    "DmaPacketBench:rewritePacketCopy": {
+      "matched_fns": 8,
+      "lean_is_exclusive": 0,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 0,
+      "lean_byte_array_uset(": 0,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 0,
+      "lean_alloc_ctor": 2,
+      "LEAN_STACK_CTOR": 0,
+      "l_ByteArray_extract": 1,
+      "lean_byte_array_copy_slice": 0,
+      "lean_mk_empty_byte_array": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 0,
+      "lean_inc_ref(": 0,
+      "lean_dec(": 34,
+      "lean_dec_ref(": 8
+    },
+    "DmaPacketBench:rewritePacketDma_unbox": {
+      "matched_fns": 6,
+      "lean_is_exclusive": 0,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 0,
+      "lean_byte_array_uset(": 0,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 0,
+      "lean_alloc_ctor": 0,
+      "LEAN_STACK_CTOR": 0,
+      "l_ByteArray_extract": 0,
+      "lean_byte_array_copy_slice": 0,
+      "lean_mk_empty_byte_array": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 0,
+      "lean_inc_ref(": 0,
+      "lean_dec(": 0,
+      "lean_dec_ref(": 0
+    },
+    "TupleLoopBoxes:checkBFS_loops": {
+      "matched_fns": 35,
+      "lean_is_exclusive": 13,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 0,
+      "lean_byte_array_uset(": 0,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 0,
+      "lean_alloc_ctor": 37,
+      "LEAN_STACK_CTOR": 0,
+      "l_ByteArray_extract": 0,
+      "lean_byte_array_copy_slice": 0,
+      "lean_mk_empty_byte_array": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 57,
+      "lean_inc_ref(": 0,
+      "lean_dec(": 57,
+      "lean_dec_ref(": 78
+    },
+    "TupleLoopBoxes:all": {
+      "lean_is_exclusive": 15,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 0,
+      "lean_byte_array_uset(": 0,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 0,
+      "lean_alloc_ctor": 52,
+      "LEAN_STACK_CTOR": 0,
+      "l_ByteArray_extract": 0,
+      "lean_byte_array_copy_slice": 0,
+      "lean_mk_empty_byte_array": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 83,
+      "lean_inc_ref(": 4,
+      "lean_dec(": 140,
+      "lean_dec_ref(": 113
+    },
+    "SharedRead:stepOwned_stepBorrow": {
+      "matched_fns": 5,
+      "lean_is_exclusive": 0,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 0,
+      "lean_byte_array_uset(": 0,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 0,
+      "lean_alloc_ctor": 0,
+      "LEAN_STACK_CTOR": 0,
+      "l_ByteArray_extract": 0,
+      "lean_byte_array_copy_slice": 0,
+      "lean_mk_empty_byte_array": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 0,
+      "lean_inc_ref(": 0,
+      "lean_dec(": 4,
+      "lean_dec_ref(": 5
+    },
+    "ParallelTaskUnique:phase2Unique": {
+      "matched_fns": 6,
+      "lean_is_exclusive": 0,
+      "lean_sarray_ensure_exclusive": 0,
+      "lean_byte_array_uset_unique": 8,
+      "lean_byte_array_uset(": 0,
+      "lean_array_uset_unique": 0,
+      "lean_array_push_unique": 0,
+      "lean_alloc_ctor": 1,
+      "LEAN_STACK_CTOR": 0,
+      "l_ByteArray_extract": 0,
+      "lean_byte_array_copy_slice": 0,
+      "lean_mk_empty_byte_array": 0,
+      "lean_mark_mt": 0,
+      "lean_inc(": 1,
+      "lean_inc_ref(": 0,
+      "lean_dec(": 4,
+      "lean_dec_ref(": 2
+    }
+  },
+  "benchmarks": {
+    "packedProvedInPlace_n4_c18": {
+      "args": [
+        "4",
+        "18"
+      ],
+      "rounds": 3,
+      "median_ns": 57.379,
+      "min_ns": 56.248,
+      "max_ns": 61.404,
+      "all_ns": [
+        57.379,
+        61.404,
+        56.248
+      ],
+      "median_time_s": 0.0003,
+      "states": 4752,
+      "transitions": 13080,
+      "violations": 0
+    },
+    "packedProvedInPlaceUnique_n4_c18": {
+      "args": [
+        "4",
+        "18"
+      ],
+      "rounds": 3,
+      "median_ns": 47.699,
+      "min_ns": 46.13,
+      "max_ns": 50.049,
+      "all_ns": [
+        50.049,
+        46.13,
+        47.699
+      ],
+      "median_time_s": 0.0002,
+      "states": 4752,
+      "transitions": 13080,
+      "violations": 0
+    },
+    "packedProvedUnboxed_n4_c18": {
+      "args": [
+        "4",
+        "18"
+      ],
+      "rounds": 3,
+      "median_ns": 43.298,
+      "min_ns": 43.078,
+      "max_ns": 43.859,
+      "all_ns": [
+        43.078,
+        43.298,
+        43.859
+      ],
+      "median_time_s": 0.0002,
+      "states": 4752,
+      "transitions": 13080,
+      "violations": 0
+    },
+    "packedProvedInPlace_n4_c22": {
+      "args": [
+        "4",
+        "22"
+      ],
+      "rounds": 3,
+      "median_ns": 72.777,
+      "min_ns": 72.303,
+      "max_ns": 77.766,
+      "all_ns": [
+        77.766,
+        72.777,
+        72.303
+      ],
+      "median_time_s": 0.0003,
+      "states": 4752,
+      "transitions": 13080,
+      "violations": 0
+    },
+    "packedProvedInPlaceUnique_n4_c22": {
+      "args": [
+        "4",
+        "22"
+      ],
+      "rounds": 3,
+      "median_ns": 78.037,
+      "min_ns": 69.55,
+      "max_ns": 93.452,
+      "all_ns": [
+        78.037,
+        93.452,
+        69.55
+      ],
+      "median_time_s": 0.0004,
+      "states": 4752,
+      "transitions": 13080,
+      "violations": 0
+    },
+    "packedProvedUnboxed_n4_c22": {
+      "args": [
+        "4",
+        "22"
+      ],
+      "rounds": 3,
+      "median_ns": 92.707,
+      "min_ns": 90.102,
+      "max_ns": 100.037,
+      "all_ns": [
+        90.102,
+        92.707,
+        100.037
+      ],
+      "median_time_s": 0.0004,
+      "states": 4752,
+      "transitions": 13080,
+      "violations": 0
+    },
+    "packedProvedInPlace_n6_c22": {
+      "args": [
+        "6",
+        "22"
+      ],
+      "rounds": 3,
+      "median_ns": 213.896,
+      "min_ns": 211.838,
+      "max_ns": 298.031,
+      "all_ns": [
+        298.031,
+        213.896,
+        211.838
+      ],
+      "median_time_s": 0.391,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "packedProvedInPlaceUnique_n6_c22": {
+      "args": [
+        "6",
+        "22"
+      ],
+      "rounds": 3,
+      "median_ns": 181.532,
+      "min_ns": 150.341,
+      "max_ns": 186.414,
+      "all_ns": [
+        186.414,
+        181.532,
+        150.341
+      ],
+      "median_time_s": 0.3318,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "packedProvedUnboxed_n6_c22": {
+      "args": [
+        "6",
+        "22"
+      ],
+      "rounds": 3,
+      "median_ns": 135.059,
+      "min_ns": 129.031,
+      "max_ns": 151.307,
+      "all_ns": [
+        151.307,
+        129.031,
+        135.059
+      ],
+      "median_time_s": 0.2469,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "packedProvedShared_n4_c18": {
+      "args": [
+        "4",
+        "18"
+      ],
+      "rounds": 1,
+      "median_ns": 18687.254,
+      "min_ns": 18687.254,
+      "max_ns": 18687.254,
+      "all_ns": [
+        18687.254
+      ],
+      "median_time_s": 0.0888,
+      "states": 4752,
+      "transitions": 13080,
+      "violations": 0
+    },
+    "packedProvedShared_n4_c22": {
+      "args": [
+        "4",
+        "22"
+      ],
+      "rounds": 1,
+      "median_ns": 261562.772,
+      "min_ns": 261562.772,
+      "max_ns": 261562.772,
+      "all_ns": [
+        261562.772
+      ],
+      "median_time_s": 1.2429,
+      "states": 4752,
+      "transitions": 13080,
+      "violations": 0
+    },
+    "packedU64_n6_c22": {
+      "args": [
+        "6",
+        "22"
+      ],
+      "rounds": 3,
+      "median_ns": 189.497,
+      "min_ns": 189.278,
+      "max_ns": 197.428,
+      "all_ns": [
+        189.497,
+        197.428,
+        189.278
+      ],
+      "median_time_s": 0.3464,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "packedPair_n6_c22": {
+      "args": [
+        "6",
+        "22"
+      ],
+      "rounds": 3,
+      "median_ns": 214.172,
+      "min_ns": 211.342,
+      "max_ns": 218.477,
+      "all_ns": [
+        211.342,
+        218.477,
+        214.172
+      ],
+      "median_time_s": 0.3915,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "packedPairStep_5m": {
+      "args": [
+        "5000000"
+      ],
+      "rounds": 3,
+      "median_ns": 1.521,
+      "min_ns": 1.463,
+      "max_ns": 1.764,
+      "all_ns": [
+        1.521,
+        1.463,
+        1.764
+      ],
+      "median_time_s": 0.0076,
+      "states": null,
+      "transitions": null,
+      "violations": null
+    },
+    "packedPairUnboxed_for_nat_5m": {
+      "args": [
+        "for_nat",
+        "5000000"
+      ],
+      "rounds": 3,
+      "median_ns": 1.756,
+      "min_ns": 1.721,
+      "max_ns": 1.905,
+      "all_ns": [
+        1.721,
+        1.905,
+        1.756
+      ],
+      "median_time_s": 0.0088,
+      "states": null,
+      "transitions": null,
+      "violations": null
+    },
+    "packedPairUnboxed_scalar_5m": {
+      "args": [
+        "scalar",
+        "5000000"
+      ],
+      "rounds": 3,
+      "median_ns": 1.879,
+      "min_ns": 1.535,
+      "max_ns": 1.887,
+      "all_ns": [
+        1.879,
+        1.887,
+        1.535
+      ],
+      "median_time_s": 0.0094,
+      "states": null,
+      "transitions": null,
+      "violations": null
+    },
+    "tupleLoopBoxes_n6": {
+      "args": [
+        "6"
+      ],
+      "rounds": 3,
+      "median_ns": 267.26,
+      "min_ns": 265.03,
+      "max_ns": 281.84,
+      "all_ns": [
+        281.84,
+        267.26,
+        265.03
+      ],
+      "median_time_s": 0.4885,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "byteSpanBench_extract_300": {
+      "args": [
+        "extract",
+        "300"
+      ],
+      "rounds": 3,
+      "median_ns": 54.004,
+      "min_ns": 53.41,
+      "max_ns": 54.125,
+      "all_ns": [
+        54.004,
+        54.125,
+        53.41
+      ],
+      "median_time_s": 0.2654,
+      "states": null,
+      "transitions": null,
+      "violations": null
+    },
+    "byteSpanBench_span_300": {
+      "args": [
+        "span",
+        "300"
+      ],
+      "rounds": 3,
+      "median_ns": 7.071,
+      "min_ns": 6.124,
+      "max_ns": 7.621,
+      "all_ns": [
+        7.621,
+        6.124,
+        7.071
+      ],
+      "median_time_s": 0.0348,
+      "states": null,
+      "transitions": null,
+      "violations": null
+    },
+    "dmaPacketBench_copy_5m": {
+      "args": [
+        "copy",
+        "5000000"
+      ],
+      "rounds": 3,
+      "median_ns": 150.299,
+      "min_ns": 149.759,
+      "max_ns": 154.241,
+      "all_ns": [
+        150.299,
+        154.241,
+        149.759
+      ],
+      "median_time_s": 0.7515,
+      "states": null,
+      "transitions": null,
+      "violations": null
+    },
+    "dmaPacketBench_dmabuf_5m": {
+      "args": [
+        "dmabuf",
+        "5000000"
+      ],
+      "rounds": 3,
+      "median_ns": 5.228,
+      "min_ns": 4.968,
+      "max_ns": 5.835,
+      "all_ns": [
+        5.835,
+        4.968,
+        5.228
+      ],
+      "median_time_s": 0.0261,
+      "states": null,
+      "transitions": null,
+      "violations": null
+    },
+    "sharedRead_owned_k1": {
+      "args": [
+        "1",
+        "owned",
+        "5000000"
+      ],
+      "rounds": 3,
+      "median_ns": 7.102,
+      "min_ns": 6.821,
+      "max_ns": 7.292,
+      "all_ns": [
+        7.102,
+        6.821,
+        7.292
+      ],
+      "median_time_s": null,
+      "states": null,
+      "transitions": null,
+      "violations": null
+    },
+    "sharedRead_persistent_k1": {
+      "args": [
+        "1",
+        "persistent",
+        "5000000"
+      ],
+      "rounds": 3,
+      "median_ns": 6.008,
+      "min_ns": 5.774,
+      "max_ns": 6.158,
+      "all_ns": [
+        6.158,
+        6.008,
+        5.774
+      ],
+      "median_time_s": null,
+      "states": null,
+      "transitions": null,
+      "violations": null
+    },
+    "sharedRead_borrowed_k1": {
+      "args": [
+        "1",
+        "borrowed",
+        "5000000"
+      ],
+      "rounds": 3,
+      "median_ns": 3.795,
+      "min_ns": 3.788,
+      "max_ns": 4.127,
+      "all_ns": [
+        3.795,
+        3.788,
+        4.127
+      ],
+      "median_time_s": null,
+      "states": null,
+      "transitions": null,
+      "violations": null
+    },
+    "sharedRead_owned_k2": {
+      "args": [
+        "2",
+        "owned",
+        "5000000"
+      ],
+      "rounds": 3,
+      "median_ns": 76.814,
+      "min_ns": 75.831,
+      "max_ns": 80.358,
+      "all_ns": [
+        80.358,
+        75.831,
+        76.814
+      ],
+      "median_time_s": null,
+      "states": null,
+      "transitions": null,
+      "violations": null
+    },
+    "sharedRead_persistent_k2": {
+      "args": [
+        "2",
+        "persistent",
+        "5000000"
+      ],
+      "rounds": 3,
+      "median_ns": 5.998,
+      "min_ns": 5.871,
+      "max_ns": 6.35,
+      "all_ns": [
+        6.35,
+        5.998,
+        5.871
+      ],
+      "median_time_s": null,
+      "states": null,
+      "transitions": null,
+      "violations": null
+    },
+    "sharedRead_borrowed_k2": {
+      "args": [
+        "2",
+        "borrowed",
+        "5000000"
+      ],
+      "rounds": 3,
+      "median_ns": 3.978,
+      "min_ns": 3.97,
+      "max_ns": 4.272,
+      "all_ns": [
+        3.978,
+        4.272,
+        3.97
+      ],
+      "median_time_s": null,
+      "states": null,
+      "transitions": null,
+      "violations": null
+    },
+    "sharedRead_owned_k4": {
+      "args": [
+        "4",
+        "owned",
+        "5000000"
+      ],
+      "rounds": 3,
+      "median_ns": 214.716,
+      "min_ns": 208.208,
+      "max_ns": 222.605,
+      "all_ns": [
+        222.605,
+        208.208,
+        214.716
+      ],
+      "median_time_s": null,
+      "states": null,
+      "transitions": null,
+      "violations": null
+    },
+    "sharedRead_persistent_k4": {
+      "args": [
+        "4",
+        "persistent",
+        "5000000"
+      ],
+      "rounds": 3,
+      "median_ns": 6.108,
+      "min_ns": 5.993,
+      "max_ns": 6.164,
+      "all_ns": [
+        6.164,
+        6.108,
+        5.993
+      ],
+      "median_time_s": null,
+      "states": null,
+      "transitions": null,
+      "violations": null
+    },
+    "sharedRead_borrowed_k4": {
+      "args": [
+        "4",
+        "borrowed",
+        "5000000"
+      ],
+      "rounds": 3,
+      "median_ns": 4.179,
+      "min_ns": 3.878,
+      "max_ns": 4.188,
+      "all_ns": [
+        3.878,
+        4.188,
+        4.179
+      ],
+      "median_time_s": null,
+      "states": null,
+      "transitions": null,
+      "violations": null
+    },
+    "parallelU64_seq_k1": {
+      "args": [
+        "6",
+        "22",
+        "1",
+        "seq"
+      ],
+      "rounds": 3,
+      "median_ns": 175.607,
+      "min_ns": 170.852,
+      "max_ns": 177.493,
+      "all_ns": [
+        175.607,
+        177.493,
+        170.852
+      ],
+      "median_time_s": 0.321,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "parallelU64_task_k1": {
+      "args": [
+        "6",
+        "22",
+        "1",
+        "task"
+      ],
+      "rounds": 3,
+      "median_ns": 214.518,
+      "min_ns": 213.397,
+      "max_ns": 218.159,
+      "all_ns": [
+        218.159,
+        213.397,
+        214.518
+      ],
+      "median_time_s": 0.3921,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "parallelOwned_k1": {
+      "args": [
+        "6",
+        "22",
+        "1"
+      ],
+      "rounds": 3,
+      "median_ns": 172.358,
+      "min_ns": 170.027,
+      "max_ns": 204.374,
+      "all_ns": [
+        170.027,
+        172.358,
+        204.374
+      ],
+      "median_time_s": 0.3151,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "parallelTaskUnique_k1": {
+      "args": [
+        "6",
+        "22",
+        "1"
+      ],
+      "rounds": 3,
+      "median_ns": 197.236,
+      "min_ns": 197.127,
+      "max_ns": 222.671,
+      "all_ns": [
+        197.127,
+        222.671,
+        197.236
+      ],
+      "median_time_s": 0.3605,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "parallelU64_seq_k2": {
+      "args": [
+        "6",
+        "22",
+        "2",
+        "seq"
+      ],
+      "rounds": 3,
+      "median_ns": 238.12,
+      "min_ns": 233.719,
+      "max_ns": 242.63,
+      "all_ns": [
+        233.719,
+        238.12,
+        242.63
+      ],
+      "median_time_s": 0.4353,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "parallelU64_task_k2": {
+      "args": [
+        "6",
+        "22",
+        "2",
+        "task"
+      ],
+      "rounds": 3,
+      "median_ns": 200.697,
+      "min_ns": 187.582,
+      "max_ns": 250.087,
+      "all_ns": [
+        250.087,
+        200.697,
+        187.582
+      ],
+      "median_time_s": 0.3669,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "parallelOwned_k2": {
+      "args": [
+        "6",
+        "22",
+        "2"
+      ],
+      "rounds": 3,
+      "median_ns": 107.527,
+      "min_ns": 106.475,
+      "max_ns": 117.524,
+      "all_ns": [
+        107.527,
+        106.475,
+        117.524
+      ],
+      "median_time_s": 0.1966,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "parallelTaskUnique_k2": {
+      "args": [
+        "6",
+        "22",
+        "2"
+      ],
+      "rounds": 3,
+      "median_ns": 181.123,
+      "min_ns": 159.756,
+      "max_ns": 199.791,
+      "all_ns": [
+        181.123,
+        159.756,
+        199.791
+      ],
+      "median_time_s": 0.3311,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "parallelU64_seq_k4": {
+      "args": [
+        "6",
+        "22",
+        "4",
+        "seq"
+      ],
+      "rounds": 3,
+      "median_ns": 241.175,
+      "min_ns": 225.913,
+      "max_ns": 243.14,
+      "all_ns": [
+        241.175,
+        243.14,
+        225.913
+      ],
+      "median_time_s": 0.4409,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "parallelU64_task_k4": {
+      "args": [
+        "6",
+        "22",
+        "4",
+        "task"
+      ],
+      "rounds": 3,
+      "median_ns": 156.224,
+      "min_ns": 155.2,
+      "max_ns": 178.621,
+      "all_ns": [
+        156.224,
+        178.621,
+        155.2
+      ],
+      "median_time_s": 0.2856,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "parallelOwned_k4": {
+      "args": [
+        "6",
+        "22",
+        "4"
+      ],
+      "rounds": 3,
+      "median_ns": 57.904,
+      "min_ns": 54.765,
+      "max_ns": 64.243,
+      "all_ns": [
+        54.765,
+        57.904,
+        64.243
+      ],
+      "median_time_s": 0.1058,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "parallelTaskUnique_k4": {
+      "args": [
+        "6",
+        "22",
+        "4"
+      ],
+      "rounds": 3,
+      "median_ns": 146.793,
+      "min_ns": 145.002,
+      "max_ns": 146.809,
+      "all_ns": [
+        146.793,
+        146.809,
+        145.002
+      ],
+      "median_time_s": 0.2683,
+      "states": 1827936,
+      "transitions": 6803688,
+      "violations": 0
+    },
+    "taskTransfer_unique_32mb_20": {
+      "args": [
+        "unique",
+        "32",
+        "20"
+      ],
+      "rounds": 3,
+      "median_ns": 44645.8,
+      "min_ns": 40945.85,
+      "max_ns": 135250.0,
+      "all_ns": [
+        44645.8,
+        135250.0,
+        40945.85
+      ],
+      "median_time_s": 0.0009,
+      "states": null,
+      "transitions": null,
+      "violations": null
+    },
+    "taskTransfer_stock_32mb_20": {
+      "args": [
+        "stock",
+        "32",
+        "20"
+      ],
+      "rounds": 3,
+      "median_ns": 831195.85,
+      "min_ns": 768660.4,
+      "max_ns": 839475.0,
+      "all_ns": [
+        768660.4,
+        831195.85,
+        839475.0
+      ],
+      "median_time_s": 0.0166,
+      "states": null,
+      "transitions": null,
+      "violations": null
+    }
+  },
+  "mark_linear": {
+    "inplace_exit": 0,
+    "inplace_stdout": "inplace ok b1[0]=42",
+    "shared_exit": 1,
+    "shared_stderr": "backtrace:\n0   markLinearCheck                     0x00000001043252dc _ZN4leanL15print_backtraceEb + 60\n1   markLinearCheck                     0x0000000104324c60 lean_copy_sarray_nonlinear + 80\n2   markLinearCheck                     0x0000000104230ac4 _lean_main + 644\n3   markLinearCheck                     0x000000010431f030 _ZNSt3__110__function6__funcIZ13lean_run_mainE3$_0FvvEEclEv + 40\n4   markLinearCheck                     0x000000010431dcc0 _ZN4lean7lthread3imp5_mainEPv + 60\n5   libsystem_pthread.dylib             0x000000019ae81ce4 _pthread_start + 136\n6   libsystem_pthread.dylib             0x000000019ae7ccd0 thread_start + 8\nINTERNAL PANIC: scalar array marked by `markLinear` was used non-linearly",
+    "passed": true
+  },
+  "sneak_box_check": {
+    "exit": 0,
+    "stdout": "pa=(5,15) py=(99,99)",
+    "stderr": "",
+    "passed": true
+  },
+  "negative_controls": {
+    "PackedProvedSharedUniqueNeg": {
+      "exit": 1,
+      "rejected": true,
+      "output": "neg/PackedProvedSharedUniqueNeg.lean:27:33: error: `LnppPLoopUnique.Tbl.insert` needs `t` unique (`@*`), but in `visitSharedBug` the value passed may have another reference"
+    },
+    "TaskTransferNeg": {
+      "exit": 1,
+      "rejected": true,
+      "output": "neg/TaskTransferNeg.lean:14:11: error: `Task.spawnUnique` needs `arg` unique (`@*`), but in `useAfterSpawnUnique` the value passed may have another reference"
+    },
+    "SharedReadEscapeNeg": {
+      "warn_mode_exit": 0,
+      "warn_count": 3,
+      "warn_output": "neg/SharedReadEscapeNeg.lean:28:12: warning: borrow escape: in `loopBorrowEscapesToOwned`, explicit `@&` parameter `t` escapes \u2014 passed to owned parameter of `stepOwned` (inserts hidden `inc`/`dec`)\nneg/SharedReadEscapeNeg.lean:32:16: warning: borrow escape: in `borrowEscapesToPair`, explicit `@&` parameter `t` escapes \u2014 stored in constructor `Prod.mk` (inserts hidden `inc`/`dec`)\nneg/SharedReadEscapeNeg.lean:36:16: warning: borrow escape: in `borrowEscapesToTask`, explicit `@&` parameter `t` escapes \u2014 captured in closure passed to `Task.spawn` (triggers `lean_mark_mt` promotion and hidden `inc`/`dec`)",
+      "error_mode_exit": 1,
+      "error_count": 3,
+      "error_output": "neg/SharedReadEscapeNeg.lean:28:12: error: borrow escape: in `loopBorrowEscapesToOwned`, explicit `@&` parameter `t` escapes \u2014 passed to owned parameter of `stepOwned` (inserts hidden `inc`/`dec`)\nneg/SharedReadEscapeNeg.lean:32:16: error: borrow escape: in `borrowEscapesToPair`, explicit `@&` parameter `t` escapes \u2014 stored in constructor `Prod.mk` (inserts hidden `inc`/`dec`)\nneg/SharedReadEscapeNeg.lean:36:16: error: borrow escape: in `borrowEscapesToTask`, explicit `@&` parameter `t` escapes \u2014 captured in closure passed to `Task.spawn` (triggers `lean_mark_mt` promotion and hidden `inc`/`dec`)",
+      "clean_SharedRead_exit": 0,
+      "clean_SharedRead_output": "",
+      "passed": true
+    },
+    "DmaBufDoubleUseNeg": {
+      "exit": 1,
+      "rejected": true,
+      "output": "neg/DmaBufDoubleUseNeg.lean:10:13: error: `DmaBuf.intoPa` needs `b` unique (`@*`), but in `doubleEnqueueDmaBug` the value passed may have another reference\n\nNote: `DmaBuf.intoPa` is named 2 times in this declaration, and the compiled code does not say which of them this is. The first is shown."
+    }
+  }
+}

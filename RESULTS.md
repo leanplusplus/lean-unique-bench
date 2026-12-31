@@ -9,6 +9,7 @@ Attribution: Derived from [`odysseus0/lean-model-checker-perf`](https://github.c
 - **PR C (`#18` + `#20`):** branch `perf/elide-exclusive-and-stacklocal`, commit `edb7dc81a7b2fdfa2c7ee153e3fe6fbd4bafe5da`, `Apple clang 21.0.0`, `-O3 -DNDEBUG`.
 - **PR D (`#19` + `#21`):** branch `feat/unique-task-and-borrow-diag`, commit `088d93a9c46acca538fb423dc79fcd4dac95f45f`, `Apple clang 21.0.0`, `-O3 -DNDEBUG`.
 - **Unified Release (`v4.38.0-lnpp.3`):** `leanplusplus/lean4:v4.38.0-lnpp.3` (`Lean version 4.38.0-lnpp.3, arm64-apple-darwin27.3.0, commit 3a726320f43ebca1b93894487d33bc5839a5d03f, Release`, `-O3 -DNDEBUG`, combining `#18`, `#19`, `#20`, `#21`, and `#25`).
+- **Zero-Copy Systems Release (`v4.38.0-lnpp.4`):** `leanplusplus/lean4:v4.38.0-lnpp.4` (`Lean version 4.38.0-lnpp.4, arm64-apple-darwin27.3.0, commit 9b2651ff6b5e6502bbad4bca69b1a54e37799b71, Release`, `-O3 -DNDEBUG`, adding `compiler.unboxScalars`, `compiler.scalarizeLoops`, transitive join-point `StackAlloc`, `Init.Data.ByteSpan`, `Init.Data.MutByteSlice` + `@* DmaBuf`, and `Init.System.Volatile` via `#28`).
 - **API compatibility note:** `v4.38.0-lnpp.2` (branched pre-`nightly-2026-12-15`) does not include upstream `ByteArray.{uget,uset}UInt64LE`, so `LnppCompat.lean` implements bounds-proved 8-byte `ByteArray.uget`/`uset` accessors (`usetUInt64LE` `@*?` and `usetUInt64LEUnique` `@*`), directly exercising `#18`'s `lean_byte_array_uset` -> `lean_byte_array_uset_unique` lowering across all toolchains.
 
 ## Unified Release Verification (`leanplusplus/lean4:v4.38.0-lnpp.3`)
@@ -80,3 +81,17 @@ Raw JSON data: [`results/baseline_v4.38.0-lnpp.2.json`](results/baseline_v4.38.0
 | `ParallelU64` vs `ParallelTaskUnique` | `N=5, capBits=25, k=4` (256 MB) | 1,052.90 ns/state | **86.40 ns/state** (search-only) | **12.2×** total (**~9×** pure search; `seq` = 342.87) |
 
 - **Compile-time rejection (`neg/TaskTransferNeg.lean`):** Rejected (`EXIT=1`): `` `Task.spawnUnique` needs `arg` unique (`@*`), but in `useAfterSpawnUnique` the value passed may have another reference ``.
+
+### 5. Zero-Copy Systems & Unboxed Scalars (`leanplusplus/lean4:v4.38.0-lnpp.4`, `#28`)
+
+Recorded in [`results/v4.38.0-lnpp.4.json`](results/v4.38.0-lnpp.4.json) (3-round median, `-O3 -DNDEBUG`, clean `lake build` with 109 jobs / 0 errors):
+
+| Benchmark | Allocating / Sentinel Baseline | Idiomatic `v4.38.0-lnpp.4` | Speedup | Verified C-IR Counts |
+|---|---:|---:|---:|---|
+| `ByteSpanBench` (`16,384 × 300` 64B wire frames) | `extract`: 54.00 ns/frame (`lean_alloc_ctor=1`) | `span` (`ByteSpan`): **7.07 ns/frame** | **7.64×** | `lean_alloc_ctor=0`, `l_ByteArray_extract=0`, `LEAN_STACK_CTOR=3` |
+| `DmaPacketBench` (`5,000,000` 64B NAT44 packets) | `copy`: 150.30 ns/pkt (`lean_alloc_ctor=2`, `extract=1`) | `dmabuf` (`MutByteSlice` + `@* DmaBuf`): **5.23 ns/pkt** | **28.7×** | `lean_alloc_ctor=0`, `l_ByteArray_extract=0`, `lean_inc/dec=0` |
+| `PackedProvedUnboxed` (`N=4, c=18`, 4,752 states) | `Unique` (`mask+1`/`+2`): 47.70 ns/state (`InPlace`: 57.38) | `Option (Bool × USize)` + `while`: **43.30 ns/state** | **-9.2%** (-24.5% vs InPlace) | `probeUnboxed___unbox`, `expand`, `conflict`, `critCount`: `lean_alloc_ctor=0` |
+| `PackedProvedUnboxed` (`N=6, c=22`, 1,827,936 states) | `Unique` (`mask+1`/`+2`): 181.53 ns/state (`InPlace`: 213.90) | `Option (Bool × USize)` + `while`: **135.06 ns/state** | **-25.6%** (-36.9% vs InPlace) | `ba_uset_unique=45`, `arr_push_unique=5`, `is_excl=0`, `lean_alloc_ctor=0` |
+| `PackedPairUnboxed` (`5,000,000` iters) | `PackedPairStep`: 1.52 ns/iter (`lnpp.2`: 10.45) | `PackedPairUnboxed` (`for_nat` / `scalar`): **1.76 / 1.88 ns/iter** | **5.56×–6.87× vs `lnpp.2`** | `stepPairReturn___unbox` & `loopPairScalar`: `lean_alloc_ctor=0`, `LEAN_STACK_CTOR=0` |
+
+- **Compile-time rejection (`neg/DmaBufDoubleUseNeg.lean`):** Rejected (`EXIT=1`): `` `DmaBuf.intoPa` needs `b` unique (`@*`), but in `doubleEnqueueDmaBug` the value passed may have another reference ``.
