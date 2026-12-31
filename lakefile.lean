@@ -22,6 +22,10 @@ lean_lib PackedLoopUnique where
   moreLeancArgs := #["-O3", "-DNDEBUG"]
 
 @[default_target]
+lean_lib PackedLoopUnboxed where
+  moreLeancArgs := #["-O3", "-DNDEBUG"]
+
+@[default_target]
 lean_exe packedProvedShared where
   root := `PackedProvedShared
   moreLeancArgs := #["-O3", "-DNDEBUG"]
@@ -37,6 +41,11 @@ lean_exe packedProvedInPlaceUnique where
   moreLeancArgs := #["-O3", "-DNDEBUG"]
 
 @[default_target]
+lean_exe packedProvedUnboxed where
+  root := `PackedProvedUnboxed
+  moreLeancArgs := #["-O3", "-DNDEBUG"]
+
+@[default_target]
 lean_exe packedU64 where
   root := `PackedU64
   moreLeancArgs := #["-O3", "-DNDEBUG"]
@@ -49,6 +58,21 @@ lean_exe packedPair where
 @[default_target]
 lean_exe packedPairStep where
   root := `PackedPairStep
+  moreLeancArgs := #["-O3", "-DNDEBUG"]
+
+@[default_target]
+lean_exe packedPairUnboxed where
+  root := `PackedPairUnboxed
+  moreLeancArgs := #["-O3", "-DNDEBUG"]
+
+@[default_target]
+lean_exe byteSpanBench where
+  root := `ByteSpanBench
+  moreLeancArgs := #["-O3", "-DNDEBUG"]
+
+@[default_target]
+lean_exe dmaPacketBench where
+  root := `DmaPacketBench
   moreLeancArgs := #["-O3", "-DNDEBUG"]
 
 @[default_target]
